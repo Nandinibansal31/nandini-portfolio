@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Syne', sans-serif;
+    background-color: #050A14;
+    color: #E2E8F0;
+    overflow-x: hidden;
+  }
+
+  ::-webkit-scrollbar {
+    width: 4px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #050A14;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #00F5D4;
+    border-radius: 4px;
+  }
+
+  ::selection {
+    background: rgba(0, 245, 212, 0.25);
+    color: #fff;
+  }
+
+  input::placeholder,
+  textarea::placeholder {
+    color: #64748B;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    background: linear-gradient(135deg, #00F5D4, #7B61FF);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .text-gradient-alt {
+    background: linear-gradient(135deg, #7B61FF, #FF6B6B);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .border-gradient {
+    border: 1px solid transparent;
+    background-clip: padding-box;
+  }
+
+  .glow-accent {
+    box-shadow: 0 0 30px rgba(0, 245, 212, 0.3);
+  }
+
+  .glow-accent-lg {
+    box-shadow: 0 0 60px rgba(0, 245, 212, 0.2);
+  }
+}
